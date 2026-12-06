@@ -1,6 +1,6 @@
 cask "toerings" do
-  version "0.7.6"
-  sha256 "93fcd24c1dd4182f988a83eb998c67b1ee8855693a950e5de4190ee078685382"
+  version "0.7.7"
+  sha256 "c39f32cd4b2342948599d377f3377eb87813f60a2afa0768905234676c2a4507"
 
   url "https://github.com/ChrisLauinger77/toerings/releases/download/v#{version}/ToeRings_#{version}_universal.app.zip"
   name "ToeRings"
