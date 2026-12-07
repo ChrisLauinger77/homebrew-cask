@@ -1,6 +1,6 @@
 cask "stream-gui-rs" do
-  version "1.11.1"
-  sha256 "90661a146dd6759941fa4b443f4ec8d5c5830daa9cd46a6d4c1ebc0147ae2f35"
+  version "1.11.2"
+  sha256 "51d8aa7e44f65f8f083575f372a423ffd8311051be423c552d83cf53c967db62"
 
   url "https://github.com/ChrisLauinger77/stream-gui-rs/releases/download/v#{version}/Stream-GUI-RS_#{version}_macos_universal.dmg"
   name "Stream GUI RS"
