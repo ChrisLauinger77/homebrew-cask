@@ -1,6 +1,6 @@
 cask "headsetcontrol-macostray" do
-  version "3.5.0"
-  sha256 "c70544cf810c14dec73dbbbfe9027a3f6b626c88a2eca22b14feb9dca2461e24"
+  version "3.5.1"
+  sha256 "13826c3c0977df29115673cd43be8656c85f0386edf2b78178cf99fb7ca062dc"
 
   url "https://github.com/ChrisLauinger77/HeadsetControl-MacOSTray/releases/download/v#{version}/HeadsetControl-MacOSTray.zip"
   name "HeadsetControl-MacOSTray"
